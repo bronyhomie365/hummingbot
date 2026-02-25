@@ -1,0 +1,1 @@
+print('🧬 [SPECTER_TRACE] Executing: test_hummingbot_init')
